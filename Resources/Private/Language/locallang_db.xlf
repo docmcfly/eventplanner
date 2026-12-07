@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:eventplanner/Resources/Private/Language/locallang_db.xlf" product-name="eventplanner">
+		<header/>
+		<body>
+			<trans-unit id="tx_eventplanner_domain_model_event">
+				<source>Event plan / survey</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.name">
+				<source>Event plan / survey</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.description">
+				<source>Description</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.register_end">
+				<source>Registration deadline</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.event_coordinator">
+				<source>Coordinator</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.max_votes">
+				<source>Maximum votes per user (0 = unlimited)</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.max_votes.description">
+				<source>How many options one logged in frontend user may choose in this event / survey.</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.display_names">
+				<source>Show the names of the participants</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.place_of_work">
+				<source>Option / Place of work</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_placeofwork">
+				<source>Option / Place of work</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_placeofwork.name">
+				<source>Option / Place of work</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_placeofwork.max_members">
+				<source>Maximum participants (0 = unlimited)</source>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_placeofwork.members">
+				<source>Participants</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

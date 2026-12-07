@@ -1,10 +1,22 @@
 {
 	"name" : "cylancer/eventplanner",
 	"type" : "typo3-cms-extension",
-	"description" : "A small event planner for frontend user. ",
+	"description" : "Event Planner - You can organize helper for your event. Plan places of work and the front end users can register for it.",
 	"license" : "GPL-2.0-or-later",
+	"keywords" : [
+		"TYPO3",
+		"extension",
+		"event",
+		"planner",
+		"survey",
+		"frontend user"
+	],
 	"require" : {
-		"typo3/cms-core" : "^13.4"
+		"php" : "^8.2",
+		"typo3/cms-core" : "^14.3",
+		"typo3/cms-extbase" : "^14.3",
+		"typo3/cms-fluid" : "^14.3",
+		"typo3/cms-frontend" : "^14.3"
 	},
 	"autoload" : {
 		"psr-4" : {
@@ -24,7 +36,11 @@
 	},
 	"extra" : {
 		"typo3/cms" : {
-			"extension-key" : "eventplanner"
+			"extension-key" : "eventplanner",
+			"version" : "5.2.1",
+			"Package" : {
+				"providesPackages" : {}
+			}
 		}
 	}
 }

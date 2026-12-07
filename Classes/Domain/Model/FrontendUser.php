@@ -3,12 +3,12 @@ namespace Cylancer\Eventplanner\Domain\Model;
 
 /**
  *
- * This file is part of the "send message" Extension for TYPO3 CMS.
+ * This file is part of the "Event Planner" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- * (c) 2022 C. Gogolin <service@cylancer.net>
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
  *
  */
 
@@ -32,7 +32,7 @@ class FrontendUser extends AbstractEntity
 
     public function getName(): string
     {
-        return $this->name;
+        return $this->name ?? '';
     }
 
     public function setFirstName(string $firstName): void
@@ -45,14 +45,14 @@ class FrontendUser extends AbstractEntity
         return $this->firstName;
     }
 
-    public function setLastName($lastName): void
+    public function setLastName(string $lastName): void
     {
         $this->lastName = $lastName;
     }
 
     public function getLastName(): string
     {
-        return $this->lastName;
+        return $this->lastName ?? '';
     }
 
     public function getUsername(): string
@@ -64,5 +64,4 @@ class FrontendUser extends AbstractEntity
     {
         $this->username = $username;
     }
-
 }

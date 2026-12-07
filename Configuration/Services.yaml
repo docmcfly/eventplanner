@@ -6,3 +6,4 @@ services:
 
   Cylancer\Eventplanner\:
     resource: '../Classes/*'
+    exclude: '../Classes/Domain/Model/*'

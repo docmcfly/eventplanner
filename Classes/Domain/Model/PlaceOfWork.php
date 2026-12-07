@@ -1,17 +1,15 @@
 <?php
 namespace Cylancer\Eventplanner\Domain\Model;
 
-/***
+/**
  *
  * This file is part of the "Event Planner" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- *  (c) 2025 C. Gogolin <service@cylancer.net>
- *  
- *  @package Cylancer\Eventplanner\Domain\Model
- *  
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
  */
 
 use TYPO3\CMS\Extbase\Persistence\ObjectStorage;
@@ -27,32 +25,22 @@ class PlaceOfWork extends AbstractEntity
     /** @var ObjectStorage<FrontendUser> */
     protected ObjectStorage $members;
 
-    /**
-     * __construct
-     */
     public function __construct()
     {
-
-        //Do not remove the next line: It would break the functionality
-        $this->initStorageObjects();
+        $this->initializeObject();
     }
 
     /**
-     * Initializes all ObjectStorage properties
-     * Do not modify this method!
-     * It will be rewritten on each save in the extension builder
-     * You may modify the constructor of this class instead
-     * 
-     * @return void
+     * Extbase does not call the constructor when it loads an object from the database.
      */
-    protected function initStorageObjects()
+    public function initializeObject(): void
     {
-        $this->members = new ObjectStorage();
+        $this->members ??= new ObjectStorage();
     }
 
     public function getName(): string
     {
-        return $this->name;
+        return $this->name ?? '';
     }
 
     public function setName(string $name): void
@@ -80,9 +68,9 @@ class PlaceOfWork extends AbstractEntity
         $this->members->detach($memberToRemove);
     }
 
+    /** @return ObjectStorage<FrontendUser> */
     public function getMembers(): ObjectStorage
     {
         return $this->members;
     }
-
 }

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:eventplanner/Resources/Private/Language/locallang_db.xlf" product-name="eventplanner">
+		<header/>
+		<body>
+			<trans-unit id="tx_eventplanner_domain_model_event">
+				<source>Event plan / survey</source>
+				<target state="translated">Veranstaltungsplanung / Umfrage</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.name">
+				<source>Event plan / survey</source>
+				<target state="translated">Veranstaltungsplanung / Umfrage</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.description">
+				<source>Description</source>
+				<target state="translated">Beschreibung der Veranstaltung / Umfrage</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.register_end">
+				<source>Registration deadline</source>
+				<target state="translated">Anmeldeschluss</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.event_coordinator">
+				<source>Coordinator</source>
+				<target state="translated">Verantwortliche Person</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.max_votes">
+				<source>Maximum votes per user (0 = unlimited)</source>
+				<target state="translated">Maximale Anzahl Stimmen pro Person (0 = unbegrenzt)</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.max_votes.description">
+				<source>How many options one logged in frontend user may choose in this event / survey.</source>
+				<target state="translated">Wie viele Optionen eine angemeldete Person (Frontend-Benutzerkonto) bei dieser Veranstaltung / Umfrage auswählen darf.</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.display_names">
+				<source>Show the names of the participants</source>
+				<target state="translated">Namen der Teilnehmenden anzeigen</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_event.place_of_work">
+				<source>Option / Place of work</source>
+				<target state="translated">Option / Einsatzort</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_placeofwork">
+				<source>Option / Place of work</source>
+				<target state="translated">Option / Einsatzort</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_placeofwork.name">
+				<source>Option / Place of work</source>
+				<target state="translated">Option / Einsatzort</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_placeofwork.max_members">
+				<source>Maximum participants (0 = unlimited)</source>
+				<target state="translated">Maximale Anzahl Teilnehmender (0 = unbegrenzt)</target>
+			</trans-unit>
+			<trans-unit id="tx_eventplanner_domain_model_placeofwork.members">
+				<source>Participants</source>
+				<target state="translated">Teilnehmende</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

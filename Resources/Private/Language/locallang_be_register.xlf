@@ -1,24 +1,20 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2019-11-17T16:38:48Z" product-name="eventplanner">
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:eventplanner/Resources/Private/Language/locallang_be_register.xlf" product-name="eventplanner">
 		<header/>
 		<body>
-
-			<trans-unit id="tx_eventplanner_register.name">
-				<source>Eventplanner / survey</source>
+			<trans-unit id="plugin.name">
+				<source>Event planner / survey</source>
 			</trans-unit>
-			<trans-unit id="tx_eventplanner_register.description">
+			<trans-unit id="plugin.description">
 				<source>Frontend users can register or vote</source>
 			</trans-unit>
-
-
 			<trans-unit id="flexforms_general.title">
 				<source>Settings</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.eventChooser">
 				<source>Event / survey</source>
 			</trans-unit>
-
 		</body>
 	</file>
 </xliff>
