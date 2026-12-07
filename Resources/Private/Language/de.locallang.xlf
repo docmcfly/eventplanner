@@ -1,39 +1,36 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2019-11-17T16:38:48Z" product-name="eventplanner">
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:eventplanner/Resources/Private/Language/locallang.xlf" product-name="eventplanner">
 		<header/>
 		<body>
-			<trans-unit id="eventplanner.description">
-				<source>Description</source>
-				<target state="tanslated">Beschreibung</target>
-			</trans-unit>
 			<trans-unit id="eventplanner.maxVotes">
 				<source>Maximum votes</source>
-				<target state="tanslated">Maximale Stimmenanzahl</target>
+				<target state="translated">Maximale Stimmenanzahl</target>
 			</trans-unit>
 			<trans-unit id="eventplanner.registerEnd">
-				<source>End of registration</source>
-				<target state="tanslated">Anmeldeschluss</target>
+				<source>Registration deadline</source>
+				<target state="translated">Anmeldeschluss</target>
 			</trans-unit>
-
 			<trans-unit id="eventplanner.place.memberCount">
-				<source>Participants count</source>
-				<target state="tanslated">Anzahl</target>
+				<source>Participants</source>
+				<target state="translated">Anzahl</target>
 			</trans-unit>
 			<trans-unit id="eventplanner.place.addMember">
 				<source>I'm in</source>
-				<target state="tanslated">Ich bin dabei</target>
+				<target state="translated">Ich bin dabei</target>
 			</trans-unit>
 			<trans-unit id="eventplanner.place.removeMember">
-				<source>I'm afraid I'm not in</source>
-				<target state="tanslated">Ich bin leider nicht dabei</target>
+				<source>Unfortunately I can't make it</source>
+				<target state="translated">Ich bin leider nicht dabei</target>
 			</trans-unit>
-
+			<trans-unit id="eventplanner.error.notLoggedIn">
+				<source>Please log in to register for the event / survey.</source>
+				<target state="translated">Bitte melde dich an, um dich für die Veranstaltung / Umfrage einzutragen.</target>
+			</trans-unit>
 			<trans-unit id="eventplanner.error.eventNotFound">
 				<source>Event / survey not found.</source>
-				<target state="tanslated">Veranstaltung / Umfrage nicht gefunden.</target>
+				<target state="translated">Veranstaltung / Umfrage nicht gefunden.</target>
 			</trans-unit>
-
 		</body>
 	</file>
 </xliff>

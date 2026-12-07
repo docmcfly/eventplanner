@@ -1,0 +1,76 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:render partial="ValidationResults"
+	arguments="{prefix: 'eventplanner', validationResults: validationResults}" />
+<f:if condition="!{validationResults.errors}">
+	<f:then>
+		<f:if condition="{event.registerEnd}">
+			<h5>
+				<f:translate key="eventplanner.registerEnd" /> :
+				<f:format.date format="d.m.Y" date="{event.registerEnd}" />
+			</h5>
+		</f:if>
+		<f:if condition="{event.maxVotes} > 0">
+			<h5>
+				<f:translate key="eventplanner.maxVotes" /> : {event.maxVotes}
+			</h5>
+		</f:if>
+		<f:format.html>{event.description}</f:format.html>
+		<hr>
+		<f:for each="{event.placeOfWork}" as="place">
+			<ul class="list-group mb-4">
+				<li class="list-group-item  d-flex justify-content-between align-items-center">
+					<h3><strong>{place.name}</strong></h3>
+					<span>
+						<span class="badge bg-primary">
+							<f:translate key="eventplanner.place.memberCount" /> :
+							{place.members->f:count()}
+							<f:if condition="{place.maxMembers} > 0">
+								/ {place.maxMembers}
+							</f:if>
+						</span>
+					</span>
+				</li>
+				<f:if condition="{event.displayNames}">
+					<f:for each="{place.members}" as="member">
+						<li class="list-group-item">
+							<f:if condition="{member.firstName}">
+								<f:then>
+									{member.firstName} {member.lastName}
+								</f:then>
+								<f:else>
+									{member.username}
+								</f:else>
+							</f:if>
+						</li>
+					</f:for>
+				</f:if>
+				<f:if condition="{canRegister.{place.uid}}">
+					<li class="list-group-item">
+						<f:variable name="ajaxUri"><f:uri.action controller="AjaxConnect" action="registerUser"
+								arguments="{placeOfWork: place.uid, ceUid: ceUid}" /></f:variable>
+						<f:form action="registerUser" controller="Event" method="post"
+							arguments="{placeOfWork: place.uid, ceUid: ceUid}" data="{uri: ajaxUri}">
+							<f:form.button type="submit" class="btn btn-outline-primary btn-lg btn-block mt-3">
+								<f:translate key="eventplanner.place.addMember" />
+							</f:form.button>
+						</f:form>
+					</li>
+				</f:if>
+				<f:if condition="{canDeregister.{place.uid}}">
+					<li class="list-group-item">
+						<f:variable name="ajaxUri"><f:uri.action controller="AjaxConnect" action="deregisterUser"
+								arguments="{placeOfWork: place.uid, ceUid: ceUid}" /></f:variable>
+						<f:form action="deregisterUser" controller="Event" method="post"
+							arguments="{placeOfWork: place.uid, ceUid: ceUid}" data="{uri: ajaxUri}">
+							<f:form.button type="submit" class="btn btn-outline-primary btn-lg btn-block mt-3">
+								<f:translate key="eventplanner.place.removeMember" />
+							</f:form.button>
+						</f:form>
+					</li>
+				</f:if>
+			</ul>
+		</f:for>
+
+	</f:then>
+</f:if>
+</html>

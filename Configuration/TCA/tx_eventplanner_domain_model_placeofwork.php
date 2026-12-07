@@ -2,32 +2,27 @@
 
 /**
  *
- * This file is part of the "Eventplanner" Extension for TYPO3 CMS.
+ * This file is part of the "Event Planner" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- * (c) 2025 C. Gogolin <service@cylancer.net> 
- * 
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
  */
 
 return [
     'ctrl' => [
-        'title' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_placeofwork.xlf:title',
+        'title' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_placeofwork',
         'label' => 'name',
         'tstamp' => 'tstamp',
         'crdate' => 'crdate',
         'sortby' => 'sorting',
-        'versioningWS' => true,
-        'languageField' => 'sys_language_uid',
-        'transOrigPointerField' => 'l10n_parent',
-        'transOrigDiffSourceField' => 'l10n_diffsource',
         'delete' => 'deleted',
-        'hideTable' => true,        
+        'hideTable' => true,
         'enablecolumns' => [
             'disabled' => 'hidden',
         ],
-        'searchFields' => 'name',
         'iconfile' => 'EXT:eventplanner/Resources/Public/Icons/tx_eventplanner_domain_model_placeofwork.gif'
     ],
     'types' => [
@@ -36,7 +31,7 @@ return [
     'columns' => [
         'name' => [
             'exclude' => false,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_placeofwork.xlf:name',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_placeofwork.name',
             'config' => [
                 'type' => 'input',
                 'size' => 30,
@@ -45,7 +40,7 @@ return [
         ],
         'max_members' => [
             'exclude' => false,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_placeofwork.xlf:maxMembers',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_placeofwork.max_members',
             'config' => [
                 'type' => 'number',
                 'size' => 4,
@@ -53,13 +48,13 @@ return [
                 'range' => [
                     'lower' => 0
                 ],
-                'default' => '0',
+                'default' => 0,
             ],
             
         ],
         'members' => [
             'exclude' => true,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_placeofwork.xlf:members',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_placeofwork.members',
             'config' => [
                 'type' => 'select',
                 'renderType' => 'selectMultipleSideBySide',

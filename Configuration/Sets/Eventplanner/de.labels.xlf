@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:eventplanner/Configuration/Sets/Eventplanner/labels.xlf" product-name="eventplanner">
+		<header/>
+		<body>
+			<trans-unit id="label">
+				<source>Event planner</source>
+				<target>Veranstaltungsplaner</target>
+			</trans-unit>
+			<trans-unit id="categories.eventplanner">
+				<source>Event planner</source>
+				<target>Veranstaltungsplaner</target>
+			</trans-unit>
+			<trans-unit id="settings.eventplanner.view.templateRootPath">
+				<source>Path to the templates (frontend)</source>
+				<target>Pfad zu den Templates (Frontend)</target>
+			</trans-unit>
+			<trans-unit id="settings.description.eventplanner.view.templateRootPath">
+				<source>Optional folder with own templates. It is used in addition to the templates of the extension, e.g. EXT:my_sitepackage/Resources/Private/Templates/</source>
+				<target>Optionaler Ordner mit eigenen Templates. Er wird zusätzlich zu den Templates der Extension verwendet, z. B. EXT:my_sitepackage/Resources/Private/Templates/</target>
+			</trans-unit>
+			<trans-unit id="settings.eventplanner.view.partialRootPath">
+				<source>Path to the partials (frontend)</source>
+				<target>Pfad zu den Partials (Frontend)</target>
+			</trans-unit>
+			<trans-unit id="settings.description.eventplanner.view.partialRootPath">
+				<source>Optional folder with own partials. It is used in addition to the partials of the extension, e.g. EXT:my_sitepackage/Resources/Private/Partials/</source>
+				<target>Optionaler Ordner mit eigenen Partials. Er wird zusätzlich zu den Partials der Extension verwendet, z. B. EXT:my_sitepackage/Resources/Private/Partials/</target>
+			</trans-unit>
+			<trans-unit id="settings.eventplanner.view.layoutRootPath">
+				<source>Path to the layouts (frontend)</source>
+				<target>Pfad zu den Layouts (Frontend)</target>
+			</trans-unit>
+			<trans-unit id="settings.description.eventplanner.view.layoutRootPath">
+				<source>Optional folder with own layouts. It is used in addition to the layouts of the extension, e.g. EXT:my_sitepackage/Resources/Private/Layouts/</source>
+				<target>Optionaler Ordner mit eigenen Layouts. Er wird zusätzlich zu den Layouts der Extension verwendet, z. B. EXT:my_sitepackage/Resources/Private/Layouts/</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

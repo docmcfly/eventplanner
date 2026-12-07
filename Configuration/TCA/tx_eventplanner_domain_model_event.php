@@ -2,32 +2,27 @@
 
 /**
  *
- * This file is part of the "Eventplanner" Extension for TYPO3 CMS.
+ * This file is part of the "Event Planner" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- * (c) 2025 C. Gogolin <service@cylancer.net> 
- * 
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
  */
 
 return [
     'ctrl' => [
-        'title' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_event.xlf:name',
+        'title' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event',
         'label' => 'name',
         'tstamp' => 'tstamp',
         'crdate' => 'crdate',
-        'versioningWS' => true,
-        'languageField' => 'sys_language_uid',
-        'transOrigPointerField' => 'l10n_parent',
-        'transOrigDiffSourceField' => 'l10n_diffsource',
         'delete' => 'deleted',
         'enablecolumns' => [
             'disabled' => 'hidden',
             'starttime' => 'starttime',
             'endtime' => 'endtime',
         ],
-        'searchFields' => 'name,description',
         'iconfile' => 'EXT:eventplanner/Resources/Public/Icons/tx_eventplanner_domain_model_event.gif'
     ],
     'types' => [
@@ -36,7 +31,7 @@ return [
     'columns' => [
         'name' => [
             'exclude' => false,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_event.xlf:name',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event.name',
             'config' => [
                 'type' => 'input',
                 'size' => 30,
@@ -46,7 +41,8 @@ return [
         ],
         'max_votes' => [
             'exclude' => false,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_event.xlf:maxVotes',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event.max_votes',
+            'description' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event.max_votes.description',
             'config' => [
                 'type' => 'number',
                 'size' => 4,
@@ -54,19 +50,18 @@ return [
                 'range' => [
                     'lower' => 0
                 ],
-                'default' => 0,
-                'min' => 1
+                'default' => 0
             ]
         ],
         'display_names' => [
             'exclude' => false,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_event.xlf:displayNames',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event.display_names',
             'config' => [
                 'type' => 'check',
                 'renderType' => 'checkboxToggle',
                 'items' => [
                     [
-                        'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_event.xlf:displayNames'
+                        'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event.display_names'
                     ]
                 ],
                 'default' => 1
@@ -74,7 +69,7 @@ return [
         ],
         'description' => [
             'exclude' => false,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_event.xlf:description',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event.description',
             'config' => [
                 'type' => 'text',
                 'enableRichtext' => true,
@@ -93,7 +88,7 @@ return [
         ],
         'register_end' => [
             'exclude' => false,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_event.xlf:registerEnd',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event.register_end',
             'config' => [
                 'dbType' => 'date',
                 'type' => 'datetime',
@@ -104,7 +99,7 @@ return [
         ],
         'event_coordinator' => [
             'exclude' => false,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_event.xlf:eventCoordinator',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event.event_coordinator',
             'config' => [
                 'type' => 'select',
                 'renderType' => 'selectSingle',
@@ -115,7 +110,7 @@ return [
         ],
         'place_of_work' => [
             'exclude' => false,
-            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_csh_tx_eventplanner_domain_model_event.xlf:placeOfWork',
+            'label' => 'LLL:EXT:eventplanner/Resources/Private/Language/locallang_db.xlf:tx_eventplanner_domain_model_event.place_of_work',
             'config' => [
                 'type' => 'inline',
                 'foreign_table' => 'tx_eventplanner_domain_model_placeofwork',
@@ -125,10 +120,7 @@ return [
                 'appearance' => [
                     'collapseAll' => 0,
                     'levelLinksPosition' => 'top',
-                    'showSynchronizationLink' => 1,
-                    'showPossibleLocalizationRecords' => 1,
-                    'useSortable' => 1,
-                    'showAllLocalizationLink' => 1
+                    'useSortable' => 1
                 ],
             ],
 

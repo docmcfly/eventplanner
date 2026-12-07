@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:eventplanner/Configuration/Sets/Eventplanner/labels.xlf" product-name="eventplanner">
+		<header/>
+		<body>
+			<trans-unit id="label">
+				<source>Event planner</source>
+			</trans-unit>
+			<trans-unit id="categories.eventplanner">
+				<source>Event planner</source>
+			</trans-unit>
+			<trans-unit id="settings.eventplanner.view.templateRootPath">
+				<source>Path to the templates (frontend)</source>
+			</trans-unit>
+			<trans-unit id="settings.description.eventplanner.view.templateRootPath">
+				<source>Optional folder with own templates. It is used in addition to the templates of the extension, e.g. EXT:my_sitepackage/Resources/Private/Templates/</source>
+			</trans-unit>
+			<trans-unit id="settings.eventplanner.view.partialRootPath">
+				<source>Path to the partials (frontend)</source>
+			</trans-unit>
+			<trans-unit id="settings.description.eventplanner.view.partialRootPath">
+				<source>Optional folder with own partials. It is used in addition to the partials of the extension, e.g. EXT:my_sitepackage/Resources/Private/Partials/</source>
+			</trans-unit>
+			<trans-unit id="settings.eventplanner.view.layoutRootPath">
+				<source>Path to the layouts (frontend)</source>
+			</trans-unit>
+			<trans-unit id="settings.description.eventplanner.view.layoutRootPath">
+				<source>Optional folder with own layouts. It is used in addition to the layouts of the extension, e.g. EXT:my_sitepackage/Resources/Private/Layouts/</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

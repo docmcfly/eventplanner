@@ -1,0 +1,16 @@
+categories:
+  eventplanner: ~
+
+settings:
+  eventplanner.view.templateRootPath:
+    default: ''
+    type: string
+    category: eventplanner
+  eventplanner.view.partialRootPath:
+    default: ''
+    type: string
+    category: eventplanner
+  eventplanner.view.layoutRootPath:
+    default: ''
+    type: string
+    category: eventplanner

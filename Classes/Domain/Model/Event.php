@@ -1,16 +1,15 @@
 <?php
 namespace Cylancer\Eventplanner\Domain\Model;
 
-/***
+/**
  *
  * This file is part of the "Event Planner" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- *  (c) 2025 C. Gogolin <service@cylancer.net>
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
  *
- *  
  */
 
 use TYPO3\CMS\Extbase\DomainObject\AbstractEntity;
@@ -19,33 +18,32 @@ use TYPO3\CMS\Extbase\Persistence\ObjectStorage;
 class Event extends AbstractEntity
 {
 
-    private const UNLIMITED_VOTES = 0;
-
     protected string $name = '';
 
     protected string $description = '';
 
-    protected \DateTime $registerEnd;
+    protected ?\DateTime $registerEnd = null;
 
-    protected FrontendUser $eventCoordinator;
+    protected ?FrontendUser $eventCoordinator = null;
 
     /** @var ObjectStorage<PlaceOfWork> */
     protected ObjectStorage $placeOfWork;
 
-    protected int $maxVotes;
+    protected int $maxVotes = 0;
 
-    protected bool $displayNames;
+    protected bool $displayNames = true;
 
     public function __construct()
     {
-
-        //Do not remove the next line: It would break the functionality
-        $this->initStorageObjects();
+        $this->initializeObject();
     }
 
-    protected function initStorageObjects(): void
+    /**
+     * Extbase does not call the constructor when it loads an object from the database.
+     */
+    public function initializeObject(): void
     {
-        $this->placeOfWork = new ObjectStorage();
+        $this->placeOfWork ??= new ObjectStorage();
     }
 
     public function getName(): string
@@ -68,22 +66,22 @@ class Event extends AbstractEntity
         $this->description = $description;
     }
 
-    public function getEventCoordinator(): FrontendUser
+    public function getEventCoordinator(): ?FrontendUser
     {
         return $this->eventCoordinator;
     }
 
-    public function setEventCoordinator(FrontendUser $eventCoordinator): void
+    public function setEventCoordinator(?FrontendUser $eventCoordinator): void
     {
         $this->eventCoordinator = $eventCoordinator;
     }
 
-    public function getRegisterEnd(): \DateTime
+    public function getRegisterEnd(): ?\DateTime
     {
         return $this->registerEnd;
     }
 
-    public function setRegisterEnd(\DateTime $registerEnd): void
+    public function setRegisterEnd(?\DateTime $registerEnd): void
     {
         $this->registerEnd = $registerEnd;
     }
@@ -98,6 +96,7 @@ class Event extends AbstractEntity
         $this->placeOfWork->detach($placeOfWorkToRemove);
     }
 
+    /** @return ObjectStorage<PlaceOfWork> */
     public function getPlaceOfWork(): ObjectStorage
     {
         return $this->placeOfWork;
@@ -108,27 +107,25 @@ class Event extends AbstractEntity
         $this->placeOfWork = $placeOfWork;
     }
 
-    public function getMaxVotes()
+    public function getMaxVotes(): int
     {
         return $this->maxVotes;
     }
 
-    public function setMaxVotes($maxVotes): self
+    public function setMaxVotes(int $maxVotes): self
     {
         $this->maxVotes = $maxVotes;
         return $this;
     }
 
-    public function getDisplayNames()
+    public function getDisplayNames(): bool
     {
         return $this->displayNames;
     }
 
-    public function setDisplayNames($displayNames): self
+    public function setDisplayNames(bool $displayNames): self
     {
         $this->displayNames = $displayNames;
         return $this;
     }
-
-
 }

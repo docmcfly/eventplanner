@@ -1,0 +1,27 @@
+# This file is part of the "Event Planner" Extension for TYPO3 CMS.
+#
+# For the full copyright and license information, please read the
+# LICENSE.txt file that was distributed with this source code.
+#
+# (c) 2025-2026 C. Gogolin <service@cylancer.net>
+
+# TypoScript of the set "eventplanner". The paths of your own templates can be set in the site settings
+# (Site Management > Sites > Settings) or with plugin.tx_eventplanner.view.templateRootPaths.20 = ... in your own TypoScript.
+plugin.tx_eventplanner {
+	view {
+		templateRootPaths {
+			0 = EXT:eventplanner/Resources/Private/Templates/
+			10 = {$eventplanner.view.templateRootPath}
+		}
+
+		partialRootPaths {
+			0 = EXT:eventplanner/Resources/Private/Partials/
+			10 = {$eventplanner.view.partialRootPath}
+		}
+
+		layoutRootPaths {
+			0 = EXT:eventplanner/Resources/Private/Layouts/
+			10 = {$eventplanner.view.layoutRootPath}
+		}
+	}
+}
